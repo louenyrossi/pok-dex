@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h2>Tipos</h2>
+
+            <a href="tipos.html?tipo=fire">🔥 Fogo</a>
+            <a href="tipos.html?tipo=water">💧 Água</a>
+            <a href="tipos.html?tipo=grass">🌿 Planta</a>
+            <a href="tipos.html?tipo=electric">⚡ Elétrico</a>
+            <a href="tipos.html?tipo=psychic">🔮 Psíquico</a>
+            <a href="tipos.html?tipo=ice">❄️ Gelo</a>
+            <a href="tipos.html?tipo=dragon">🐉 Dragão</a>
+            <a href="tipos.html?tipo=ghost">👻 Fantasma</a>
+        </aside>
+
+        <main class="container">
+
+            <h1>Pokédex</h1>
+
+            <div class="search">
+                <input id="pokemonInput" placeholder="Nome ou número">
+
+                <button id="searchBtn">
+                    Buscar
+                </button>
+            </div>
+
+            <div class="pokemon-card">
+
+                <img id="pokemonImage">
+
+                <h2 id="pokemonName"></h2>
+
+                <p id="pokemonNumber"></p>
+
+                <div id="pokemonTypes"></div>
+
+                <div class="info">
+                    <p id="pokemonHeight"></p>
+                    <p id="pokemonWeight"></p>
+                </div>
+
+                <div id="stats"></div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
